@@ -49,6 +49,8 @@ justify it, and every autonomous action passes through scope rules, approval gat
 
 > **Installing ARTEX for the first time?** [INSTALL.md](INSTALL.md) has the three-command Docker
 > setup, the first login with the setup token, and fixes for the most common installation errors.
+> A source-build path, Grok/OpenAI-compatible LLM recipe, MCP stdio client setup, and the
+> safety controls to leave on before the first task are in [docs/SETUP.md](docs/SETUP.md).
 
 ## Quick start
 

@@ -60,7 +60,9 @@ func proxyCommand(t *testing.T, env ...string) (cmd *exec.Cmd, addr string) {
 func TestUnusableUpstreamProxyEndsTheProcess(t *testing.T) {
 	for _, value := range []string{
 		"http://op:s3cr3t@127.0.0.1:3128",
-		"https://op:s3cr3t@proxy.example:3128",
+		// Link-local metadata is never a usable upstream proxy address, even when
+		// a resolver maps every name (fake-IP / catch-all DNS).
+		"https://op:s3cr3t@169.254.169.254:3128",
 		"socks5://op:s3cr3t@name..invalid:1080", // refused without a DNS query
 	} {
 		cmd, _ := proxyCommand(t, sandbox.EnvEgressUpstreamProxy+"="+value)
