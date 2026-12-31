@@ -35,6 +35,7 @@ Thumbs.db
 
 # binaries built at the repository root
 /artex
+/artex-mcp-server
 /artex-exec-wrap
 # intermediate artifacts left next to the executable by one-click update (staging file / backup / failed version / upgrade marker)
 /artex.new
